@@ -1,20 +1,20 @@
 {
-  "version": "0.2.17",
-  "notes": "### New\n\n- **Auto-learning vocabulary**: WhisperPal now automatically picks up proper nouns from your meetings and remembers corrections you make to transcripts or dictation results, helping future dictation and transcription stay accurate. You can review, keep, remove, or turn off auto-learned terms anytime in Vocabulary settings.\n- **Editable dictation results**: You can now edit completed results directly in Dictation history, and your corrections are automatically remembered for future dictations.\n- **Cloud MCP**: Connect WhisperPal to your AI assistants remotely with guided cloud setup, without needing to host your own server.\n\n### Improved\n\n- Refined the Task Queue layout and interactions for a cleaner, smoother experience when managing transcription jobs.\n\n### Fixed\n\n- Fixed layout glitches in the Task Queue view.\n\nThis release ships for macOS Apple Silicon.",
-  "pub_date": "2026-12-08T15:13:18Z",
+  "version": "0.2.18",
+  "notes": "### Fixed\n\n- **Slack huddle detection**: Improved huddle title recognition so active Slack huddles consistently show the channel, topic, or participants instead of accidentally picking up microphone or control button labels.\n- **Settings layout**: Fixed alignment of the interface language selector in General settings so it lines up neatly with the controls around it.\n\nThis release ships for macOS Apple Silicon.",
+  "pub_date": "2026-12-09T14:31:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3A5OVU1WFlEYTBycVpuVVdlL2dVQkdJRmIxOFVzWlZ6eUNnMU50Q0xuUkFzVUJiTHQ1cFA5SjlnZ1ZSNWw4TngvZnFhYzJYbG9zcjdHSjdKYlo1dkRJRitPc0hkMUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMjA2CWZpbGU6V2hpc3BlclBhbF8wLjIuMTdfbWFjb3NfYXJtNjQuYXBwLnRhci5negpDN29yNXR2dWwyakZTaGJFZ1BWbU9PcTU4RStsZFp0S1VQMVU5WnBXMlVBeS9yWGtiM1FKNjA3R3dKUFFIZk5ub2UvdnVrS21lNktDb0kvUG05bnJBUT09Cg==",
-      "url": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.17/WhisperPal_0.2.17_macos_arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3A5OVU1WFlEYXg3TmFwR3drOTdWVnN6RlV6cE1kNkN6bitETE0rWEdsVm1hK0xPVTQwRWFZaHY1c2ltdTM4YjZDUWxPR1ZjZHA0L3pqYkxpcXhuZDZVdWlFMzVxT1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2MzY4CWZpbGU6V2hpc3BlclBhbF8wLjIuMThfbWFjb3NfYXJtNjQuYXBwLnRhci5negpCSExVbnRYa3VEVHRxMkxYbm9XSjk4Q0FVeUxTQnBwdy9lN3IxTFBYbVFVNU5KTjJLYjlvY0I4ZFV5K2xmSnp6VjZWY1FENjlEUllLQ3FVTWR1bWdDQT09Cg==",
+      "url": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.18/WhisperPal_0.2.18_macos_arm64.app.tar.gz"
     }
   },
   "notes_i18n": {
-    "en": "### New\n\n- **Auto-learning vocabulary**: WhisperPal now automatically picks up proper nouns from your meetings and remembers corrections you make to transcripts or dictation results, helping future dictation and transcription stay accurate. You can review, keep, remove, or turn off auto-learned terms anytime in Vocabulary settings.\n- **Editable dictation results**: You can now edit completed results directly in Dictation history, and your corrections are automatically remembered for future dictations.\n- **Cloud MCP**: Connect WhisperPal to your AI assistants remotely with guided cloud setup, without needing to host your own server.\n\n### Improved\n\n- Refined the Task Queue layout and interactions for a cleaner, smoother experience when managing transcription jobs.\n\n### Fixed\n\n- Fixed layout glitches in the Task Queue view.\n\nThis release ships for macOS Apple Silicon.",
-    "zh-CN": "### 新增\n\n- **自动学习词汇表**：自动收集会议中出现的专有名词，并记住你在转录文稿或听写结果中所做的修改，让后续听写与转录越来越准确。你可以在「词汇表」设置中随时查看、固定、移除或关闭自动学习。\n- **听写结果直接编辑**：支持在听写历史中直接修改结果，保存时自动记住你修正过的词汇。\n- **云端 MCP**：支持通过云端方式远程连接你的 AI 助手，无需自行部署服务器即可快速完成配置。\n\n### 改进\n\n- 优化任务队列的界面布局与交互体验，管理转录任务更清晰顺手。\n\n### 修复\n\n- 修复任务队列页面的布局显示异常。\n\n本次版本发布 macOS Apple Silicon 安装包。"
+    "en": "### Fixed\n\n- **Slack huddle detection**: Improved huddle title recognition so active Slack huddles consistently show the channel, topic, or participants instead of accidentally picking up microphone or control button labels.\n- **Settings layout**: Fixed alignment of the interface language selector in General settings so it lines up neatly with the controls around it.\n\nThis release ships for macOS Apple Silicon.",
+    "zh-CN": "### 修复\n\n- **Slack 抱团识别**：修复抱团标题容易识别错误、甚至误识别为麦克风等控制按钮标题的问题，现在能更稳定地显示频道、主题或参与者名称。\n- **设置页界面语言对齐**：修复通用设置中「界面语言」下拉选项未靠右对齐的问题，与周围设置项保持一致。\n\n本次版本发布 macOS Apple Silicon 安装包。"
   },
-  "release_page": "https://github.com/HanryYu/whisperpal-releases/releases/tag/v0.2.17",
+  "release_page": "https://github.com/HanryYu/whisperpal-releases/releases/tag/v0.2.18",
   "downloads": {
-    "macos_arm64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.17/WhisperPal_0.2.17_macos_arm64.dmg",
+    "macos_arm64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.18/WhisperPal_0.2.18_macos_arm64.dmg",
     "windows_x64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_windows_x64.exe",
     "linux_x64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_linux_x64.AppImage",
     "linux_x64_deb": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_linux_x64.deb",
