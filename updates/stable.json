@@ -1,20 +1,20 @@
 {
-  "version": "0.2.18",
-  "notes": "### Fixed\n\n- **Slack huddle detection**: Improved huddle title recognition so active Slack huddles consistently show the channel, topic, or participants instead of accidentally picking up microphone or control button labels.\n- **Settings layout**: Fixed alignment of the interface language selector in General settings so it lines up neatly with the controls around it.\n\nThis release ships for macOS Apple Silicon.",
-  "pub_date": "2026-12-09T14:31:31Z",
+  "version": "0.2.19",
+  "notes": "### Fixed\n\n- **Live dictation ending**: Fixed an issue where stopping dictation right as you finished speaking could cut off the final words or phrases from your transcript.\n- **Short dictation phrases**: Fixed an issue where very brief spoken phrases followed by a short pause could occasionally be missed.\n\nThis release ships for macOS Apple Silicon.",
+  "pub_date": "2026-12-12T10:48:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3A5OVU1WFlEYXg3TmFwR3drOTdWVnN6RlV6cE1kNkN6bitETE0rWEdsVm1hK0xPVTQwRWFZaHY1c2ltdTM4YjZDUWxPR1ZjZHA0L3pqYkxpcXhuZDZVdWlFMzVxT1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2MzY4CWZpbGU6V2hpc3BlclBhbF8wLjIuMThfbWFjb3NfYXJtNjQuYXBwLnRhci5negpCSExVbnRYa3VEVHRxMkxYbm9XSjk4Q0FVeUxTQnBwdy9lN3IxTFBYbVFVNU5KTjJLYjlvY0I4ZFV5K2xmSnp6VjZWY1FENjlEUllLQ3FVTWR1bWdDQT09Cg==",
-      "url": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.18/WhisperPal_0.2.18_macos_arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3A5OVU1WFlEYXgrWVoxaEhOdFFYem5ySWh5V3krUmF1UVRaR3NFdkhKWXF1TkRhRHFPR1B1YXhtU1NXWUtGQWtxcWVGV2ZYQ1VmZzNkS05jRENiemFpTDhzbkxIZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcxNzA5CWZpbGU6V2hpc3BlclBhbF8wLjIuMTlfbWFjb3NfYXJtNjQuYXBwLnRhci5negpkWGRObDhnbEF5YmZjUWRGemFLRlJ1M1BrdzhxSkZsa2czckw5bjJIQmp3dVMza2t4REN0R2VpeUM4MkVJdFg0TWZkakc3VllYVHRGMEhqZ0g2OUNCZz09Cg==",
+      "url": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.19/WhisperPal_0.2.19_macos_arm64.app.tar.gz"
     }
   },
   "notes_i18n": {
-    "en": "### Fixed\n\n- **Slack huddle detection**: Improved huddle title recognition so active Slack huddles consistently show the channel, topic, or participants instead of accidentally picking up microphone or control button labels.\n- **Settings layout**: Fixed alignment of the interface language selector in General settings so it lines up neatly with the controls around it.\n\nThis release ships for macOS Apple Silicon.",
-    "zh-CN": "### 修复\n\n- **Slack 抱团识别**：修复抱团标题容易识别错误、甚至误识别为麦克风等控制按钮标题的问题，现在能更稳定地显示频道、主题或参与者名称。\n- **设置页界面语言对齐**：修复通用设置中「界面语言」下拉选项未靠右对齐的问题，与周围设置项保持一致。\n\n本次版本发布 macOS Apple Silicon 安装包。"
+    "en": "### Fixed\n\n- **Live dictation ending**: Fixed an issue where stopping dictation right as you finished speaking could cut off the final words or phrases from your transcript.\n- **Short dictation phrases**: Fixed an issue where very brief spoken phrases followed by a short pause could occasionally be missed.\n\nThis release ships for macOS Apple Silicon.",
+    "zh-CN": "### 修复\n\n- **听写实时转录收尾**：修复说完立刻结束听写时，最后几个字或末尾语句可能未被完整输出的问题。\n- **简短语音听写**：修复极短语音后紧接短暂静音结束时，偶尔被误判为无语音而未输出的问题。\n\n本次版本发布 macOS Apple Silicon 安装包。"
   },
-  "release_page": "https://github.com/HanryYu/whisperpal-releases/releases/tag/v0.2.18",
+  "release_page": "https://github.com/HanryYu/whisperpal-releases/releases/tag/v0.2.19",
   "downloads": {
-    "macos_arm64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.18/WhisperPal_0.2.18_macos_arm64.dmg",
+    "macos_arm64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.19/WhisperPal_0.2.19_macos_arm64.dmg",
     "windows_x64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_windows_x64.exe",
     "linux_x64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_linux_x64.AppImage",
     "linux_x64_deb": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_linux_x64.deb",
