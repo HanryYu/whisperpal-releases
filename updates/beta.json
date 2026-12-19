@@ -1,20 +1,20 @@
 {
-  "version": "0.2.20",
-  "notes": "### Improved\n\n- **Microphone speaker matching**: Your microphone audio now matches against saved people during speaker recognition. When matched, your saved name is shown automatically; otherwise it stays labeled as Me.\n\n### Fixed\n\n- **Short replies during online meetings**: Fixed an issue where brief remarks you made while another participant was speaking could be merged into the other speaker instead of attributed to you.\n- **Single-speaker microphone recordings**: Solo in-person meetings and standard microphone recordings are now attributed to Me instead of appearing as Speaker 1.\n- **Speaker display names**: Fixed cases where renaming or matching your own speaker label could still display Me, or where a speaker named Me could fall back to a generic speaker number.\n\nThis release ships for macOS Apple Silicon.",
-  "pub_date": "2026-12-14T14:18:20Z",
+  "version": "0.2.21",
+  "notes": "### Improved\n\n- **macOS 27.3 Accessibility setup**: Added a step-by-step permission guide that follows System Settings automatically—guiding you to add WhisperPal with the + button, confirm each security prompt, and authenticate to allow access.\n\nThis release ships for macOS Apple Silicon.",
+  "pub_date": "2026-12-19T12:49:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3A5OVU1WFlEYTJ3L2Y5RHg2UGExN1k3NUtQZWd5ZkNEbUVZWGo4c20zN2EyVEtmcmxrS3oyK0NtTEhub1pOMlR6R1AzN05Vc3piNHlyRU1HRVlxVXBiQitHRFcxNHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3NDcyCWZpbGU6V2hpc3BlclBhbF8wLjIuMjBfbWFjb3NfYXJtNjQuYXBwLnRhci5negpQb0Z3dVRoQ2JYWlRwYTNySVpKaHhqSUUySEwwMUl1UnR4RTc3QkMxNDN5YTFva1BnSmlrZkpEV1ZqRHlxeWk5aFplVTRPMmxrcys5RmFwY24rUDNDUT09Cg==",
-      "url": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.20/WhisperPal_0.2.20_macos_arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3A5OVU1WFlEYXdpdFp0clhCNFc2N0pBbnUyaE5nRG96OVdLRVpYeDk1aUYxaUxZcHNBVm80SlgwdnBQNHBHS1pIMExLdVBST0NtOWpMVVdsaEtsLzJ5M1JRV1lRQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg0MjY1CWZpbGU6V2hpc3BlclBhbF8wLjIuMjFfbWFjb3NfYXJtNjQuYXBwLnRhci5negp5ZlloUGZFYmY5L0Z3Z3lJUGYwNVBpYWNQQmFMVnIyMzF1Vm1QODlsOStBb0UvWDRZZnpBWlpYZDRVNnd2UGpjZGVhdmdsTWx1ekFuSmdMeUd4ZVBEQT09Cg==",
+      "url": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.21/WhisperPal_0.2.21_macos_arm64.app.tar.gz"
     }
   },
   "notes_i18n": {
-    "en": "### Improved\n\n- **Microphone speaker matching**: Your microphone audio now matches against saved people during speaker recognition. When matched, your saved name is shown automatically; otherwise it stays labeled as Me.\n\n### Fixed\n\n- **Short replies during online meetings**: Fixed an issue where brief remarks you made while another participant was speaking could be merged into the other speaker instead of attributed to you.\n- **Single-speaker microphone recordings**: Solo in-person meetings and standard microphone recordings are now attributed to Me instead of appearing as Speaker 1.\n- **Speaker display names**: Fixed cases where renaming or matching your own speaker label could still display Me, or where a speaker named Me could fall back to a generic speaker number.\n\nThis release ships for macOS Apple Silicon.",
-    "zh-CN": "### 改进\n\n- **麦克风会议人识别**：说话人识别现在支持将麦克风语音与已保存的会议人进行匹配；匹配成功时自动关联对应会议人并显示姓名，未匹配时保持为“我”。\n\n### 修复\n\n- **线上会议短插话归属**：修复他人在连续发言期间，自己简短回应或插话时可能被合并归入对方发言人的问题。\n- **单人麦克风录音归属**：仅有一位发言人的面对面会议与普通麦克风录音现在会自动归类为“我”，不再显示为“发言人 1”。\n- **发言人名称显示**：修复为“我”关联会议人或自定义姓名后仍显示为“我”，以及命名为“我”的发言人被误显示为默认编号的问题。\n\n本次版本发布 macOS Apple Silicon 安装包。"
+    "en": "### Improved\n\n- **macOS 27.3 Accessibility setup**: Added a step-by-step permission guide that follows System Settings automatically—guiding you to add WhisperPal with the + button, confirm each security prompt, and authenticate to allow access.\n\nThis release ships for macOS Apple Silicon.",
+    "zh-CN": "### 改进\n\n- **macOS 27.3 辅助功能授权引导**：全新适配 macOS 27.3 系统设置的辅助功能授权流程，根据当前窗口自动跟随提示——依次引导你点击「+」添加 WhisperPal、确认全部安全提示并完成身份验证。\n\n本次版本发布 macOS Apple Silicon 安装包。"
   },
-  "release_page": "https://github.com/HanryYu/whisperpal-releases/releases/tag/v0.2.20",
+  "release_page": "https://github.com/HanryYu/whisperpal-releases/releases/tag/v0.2.21",
   "downloads": {
-    "macos_arm64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.20/WhisperPal_0.2.20_macos_arm64.dmg",
+    "macos_arm64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.21/WhisperPal_0.2.21_macos_arm64.dmg",
     "windows_x64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_windows_x64.exe",
     "linux_x64": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_linux_x64.AppImage",
     "linux_x64_deb": "https://github.com/HanryYu/whisperpal-releases/releases/download/v0.2.15/WhisperPal_0.2.15_linux_x64.deb",
